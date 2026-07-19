@@ -1,2 +1,3 @@
-# Threat-Intelligence-in-cloud_thesis_Ibrar
+# THREAT DETECTION DURING DATA MIGRATION FROM ON 
+PREMISES SERVERS TO CLOUDS 
 This repository to hold data and code
