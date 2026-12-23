@@ -2,3 +2,9 @@ data/
 outputs/
 __pycache__/
 *.pyc
+.venv/
+.env
+*.pem
+*.key
+.ipynb_checkpoints/
+.DS_Store
