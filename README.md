@@ -1,4 +1,4 @@
-# Threat detection during cloud migration
+# Threat Detection During Data Migration from On-Premises Servers to Clouds: A Layered Framework and Benchmark Evaluation
 
 **Muhammad Ibrar · New Mexico Highlands University · M.S. thesis, 2024**
 
