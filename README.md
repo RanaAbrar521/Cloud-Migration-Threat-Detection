@@ -4,7 +4,7 @@
 
 Moving an application to the cloud can change its traffic patterns and permissions at the same time. A detector that recognizes familiar attacks may still miss activity it has never seen. This project examines that gap using labeled network records.
 
-[Run the benchmark](#run-the-benchmark) · [Evaluation protocol](docs/protocol.md) · [Five-seed results](examples/baseline.csv) · [Original snapshot](https://github.com/RanaAbrar521/Cloud-Migration-Threat-Detection/tree/557978e6c5915d79b9dcb6d43f7a539d1d854219)
+[Run the benchmark](#run-the-benchmark) · [Evaluation protocol](docs/protocol.md) · [Five-seed results](examples/baseline.csv) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Original snapshot](https://github.com/RanaAbrar521/Cloud-Migration-Threat-Detection/tree/557978e6c5915d79b9dcb6d43f7a539d1d854219)
 
 ## Research scope
 
@@ -22,7 +22,7 @@ This repository provides an **independent reconstruction** of the NSL-KDD experi
 
 ## Run the benchmark
 
-Use Python 3.12 from the repository root. On Windows, activate with `.venv\\Scripts\\activate`.
+Use Python 3.12 from the repository root. The commands below assume Bash. On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.ps1` instead of `source .venv/bin/activate`.
 
 ```sh
 python -m venv .venv
@@ -30,6 +30,8 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest -v
 ```
+
+The unit suite runs four checks without the dataset; a fifth reference-split check is optional. GitHub Actions runs these checks with the pinned baseline dependencies. It does not download the benchmark dataset or train the extended models.
 
 Download [the pinned NSL-KDD archive](https://github.com/defcom17/NSL_KDD/archive/27bbbdf5c5cccf9970b8b6037a0f19dc09c5a0a9.zip). Extract just `KDDTrain+.txt` and `KDDTest+.txt` into `data/`. Keep their original bytes and line endings. The test suite skips its dataset check until the files are present.
 
@@ -83,3 +85,4 @@ Before comparing detector results:
 - [Historical notes](docs/legacy-notes.md) preserve the earlier README. The previous launcher referenced missing modules. The original launcher and dependency list are archived under `docs/`. Root `config.py` is retained for historical reference and is independent of the current runner.
 
 For a reproducibility issue, include the commit, Python version, command and sanitized error output. Keep datasets, credentials and organizational records out of issues and commits.
+
