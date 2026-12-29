@@ -66,6 +66,16 @@ python run_all.py full
 
 Each mode writes to `outputs/<mode>/` by default. Use a fresh `--output` directory to preserve earlier runs. Inspect `runs.csv` for individual results, `summary.csv` for means and sample standard deviations, `settings.json` for provenance and `recall.png` for the comparison chart.
 
+## Reproducibility checklist
+
+Before comparing detector results:
+
+- Record the Git commit, Python version and installed dependency versions.
+- Run the dataset integrity check and unit tests before training.
+- Preserve each run in a separate output directory and retain `settings.json` alongside the metrics.
+- Compare observed and unseen attack recall separately, together with the normal-traffic false positive rate.
+- Treat benchmark results as offline evaluation, not evidence of live cloud deployment.
+
 ## Research record
 
 - Muhammad Ibrar (2024). *Threat Detection During Data Migration from On-Premises Servers to Clouds*. M.S. thesis, New Mexico Highlands University. [Author profile](https://scholar.google.com/citations?user=0T4rB38AAAAJ)
